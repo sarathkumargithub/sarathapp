@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sharath</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <h1> </h1>
+
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <h2 class="mb-4">signup form</h2>
+                <form action="" method="POST">
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+                        <label for="example names" class="form-label">User Name</label>
+                        <input type="text"  class="form-control bg-secondary text-light"  name="username" id="exampleinputname" aria-describedby="emailhelp" required>
+                    </div>
+                     <p class="text-danger fw-bold">{{error}}</p>
+                      <div class="mb-3">
+                        <label for="example names" class="form-label">Password</label>
+                        <input type="password"  class="form-control bg-secondary text-light"  name="password" id="exampleinputpassword" aria-describedby="emailhelp" required>
+                    </div>
+                     <div class="mb-3">
+                        <label for="example names" class="form-label">First Name</label>
+                        <input type="text"  class="form-control bg-secondary text-light"  name="first_name" id="exampleinputname" aria-describedby="emailhelp" required>
+                    </div>
+                         <div class="mb-3">
+                        <label for="example names" class="form-label">Last Name</label>
+                        <input type="text"  class="form-control bg-secondary text-light"  name="last_name" id="exampleinputname" aria-describedby="emailhelp" required>
+                    </div>
+                         <div class="mb-3">
+                        <label for="example names" class="form-label">Email</label>
+                        <input type="email"  class="form-control bg-secondary text-light"  name="email" id="exampleinputname" aria-describedby="emailhelp" required>
+                    </div>
+                      
+                          <div class="mb-3">
+                        <label for="example names" class="form-label">age</label>
+                        <input type="number"  class="form-control bg-secondary text-light"  name="age" id="exampleinputname" aria-describedby="emailhelp" required>
+                    </div>
+                     
+                     <label for="role">user role</label>
+                     <select name="role" class="form-select"  id="">
+                        <option value="0">Admin (0)</option>
+                        <option value="1">Manager (1)</option>
+                        <option value="2">Employee (2)</option>
+                     </select>
+                    
+                    <button type="submit" class="btn btn-primary ">submit</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

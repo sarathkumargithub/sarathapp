@@ -1,0 +1,28 @@
+<header class="bg-dark text-white mt-1 sticky-top">
+  <div class="container-fluid">
+      <div class="row">
+         <div class="col-6 col-md-6 d-flex justify-content-start justify-content-sm-stars" >
+                    <nav class="p-2 d-flex justify-content-end  pt-4">
+                        <ul class="list-inline px-5 " >
+                            <li class="list-inline-item">
+                              <h3 ><a class="text-white text-decoration-none px-5" href="/user/user_ui">order status </a></h5>
+                              
+                            </li>
+                            {% if request.user.role == 1 %}
+                            <li class="list-inline-item">
+                              <h3><a class="text-white text-decoration-none px-5" href="/user/user/">buy</a></h3>
+                            </li>
+                            <li class="list-inline-item">
+                              <h3> <a  class="text-white text-decoration-none" href="/logout/">logout</a></h3>
+                            </li>
+                            {% endif %}
+                        </ul>
+                    </nav>
+                </div>
+  </div>
+  </div>
+
+</header>
+
+
+

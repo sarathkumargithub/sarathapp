@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+ <h1>ui detials  all datas</h1>
+  <a href="/user/user"><button>add product</button></a>
+ <table>
+    <thead>
+        <tr>
+            <th>user name</th>
+            <th>product name </th>
+            <th> quantity</th>
+            <th> address</th>
+            <th>queries</th>
+            <th>update</th>
+            <th>delete</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for user in all_user %}
+            <tr> 
+                <td>{{user.user_name}}</td>
+                <td>{{user.product_name}}</td>
+                <td>{{user.quantity}}</td>
+                <td>{{user.adress}}</td>
+                <td>{{product.queries}}</td>
+                <td> <a href="{% url 'update_user' user.id %}">
+                    <button>update</button></td>
+
+                </a> 
+                
+                <td>
+                     <a href="{% url 'delete_user' user.id %}">
+                         <button style="color: red; background-color: ;">cancel</button>
+                     </a>
+                </td>
+                <td>
+                    
+                </td>
+            </tr>
+            
+        {% endfor %}
+    </tbody>
+
+ </table>
+ <img src="{% static 'assets/images/3.jpg' %}" alt="example image">
+
+ 
+ 
+ <p class="sarath">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias sit harum laudantium labore id autem, tempore odio. Dolorem ratione consectetur, magnam architecto ipsum quam excepturi placeat nostrum aut? Ex, earum!</p>
+
+{% endblock %}

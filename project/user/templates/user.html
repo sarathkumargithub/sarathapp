@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+ <h1>add product</h1>
+ <a href="/inventry/products/ui/"><button>back</button></a>
+ <form action="" method="POST">
+    {% csrf_token %}
+    {{user_form}}
+    <input type="submit" value="add user">
+ </form>
+ 
+{% endblock %}
+
+ 
